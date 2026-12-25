@@ -1,0 +1,21 @@
+[project]
+name = "adb-farm"
+version = "0.1.0"
+description = "Use network Android devices that need different adb keys from one adb server"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["cryptography>=42"]
+classifiers = ["Operating System :: POSIX :: Linux"]
+
+[project.scripts]
+adb-farm = "adb_farm.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 120
